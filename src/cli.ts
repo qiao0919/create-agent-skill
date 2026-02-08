@@ -7,7 +7,7 @@ import { validateProjectName, getVersion } from './utils/helpers.js';
 const banner = `
 ╔═══════════════════════════════════════════════════════════════════╗
 ║                                                                   ║
-║       ${chalk.cyan.bold('create-agent-skill')}                                      ║
+║       ${chalk.cyan.bold('agentskill-create')}                                       ║
 ║       ${chalk.gray('Create Agent Skills for AI Coding Assistants')}               ║
 ║                                                                   ║
 ║       ${chalk.blue('https://agentskills.help')}                                  ║
@@ -19,7 +19,7 @@ export async function run(): Promise<void> {
     const program = new Command();
 
     program
-        .name('create-agent-skill')
+        .name('agentskill-create')
         .description('Create Agent Skills with one command for Cursor, Windsurf, Claude and more')
         .version(getVersion())
         .argument('[project-name]', 'Name of the skill project')

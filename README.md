@@ -21,7 +21,7 @@
 ## 🚀 Quick Start
 
 ```bash
-npx create-agent-skill my-awesome-skill
+npx agentskill-create my-awesome-skill
 ```
 
 That's it! The CLI will guide you through the setup process.
@@ -31,7 +31,7 @@ That's it! The CLI will guide you through the setup process.
 ### Interactive Mode (Recommended)
 
 ```bash
-npx create-agent-skill my-skill-name
+npx agentskill-create my-skill-name
 ```
 
 You'll be prompted for:
@@ -47,7 +47,7 @@ You'll be prompted for:
 Skip prompts with default values:
 
 ```bash
-npx create-agent-skill my-skill-name --yes
+npx agentskill-create my-skill-name --yes
 ```
 
 ### Options
