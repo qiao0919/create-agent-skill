@@ -103,7 +103,7 @@ Feel free to modify the prompts to better suit your needs. The skill is designed
 
 ## 🌐 Discover More Skills
 
-This skill was created with [create-agent-skill](https://github.com/AuroraHuang22/create-agent-skill).
+This skill was created with [create-agent-skill](https://github.com/qiao0919/create-agent-skill).
 
 Browse more skills at **[agentskills.help](https://agentskills.help)** - The Open Directory for AI Agent Skills.
 `;
@@ -221,7 +221,7 @@ Your skill will be discoverable by developers using Cursor, Windsurf, Claude, an
 
 ## 🌐 Discover More Skills
 
-This skill was created with [create-agent-skill](https://github.com/AuroraHuang22/create-agent-skill).
+This skill was created with [create-agent-skill](https://github.com/qiao0919/create-agent-skill).
 
 Browse more skills at **[agentskills.help](https://agentskills.help)** - The Open Directory for AI Agent Skills.
 

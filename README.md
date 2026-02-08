@@ -136,15 +136,15 @@ Your skill will be discoverable by developers using Cursor, Windsurf, Claude, an
 
 We love contributions! Here's how you can help:
 
-1. **Report Bugs** - [Open an issue](https://github.com/AuroraHuang22/create-agent-skill/issues)
-2. **Suggest Features** - [Start a discussion](https://github.com/AuroraHuang22/create-agent-skill/discussions)
+1. **Report Bugs** - [Open an issue](https://github.com/qiao0919/create-agent-skill/issues)
+2. **Suggest Features** - [Start a discussion](https://github.com/qiao0919/create-agent-skill/discussions)
 3. **Submit PRs** - Fork, create a branch, and submit a pull request
 
 ### Development
 
 ```bash
 # Clone the repository
-git clone https://github.com/AuroraHuang22/create-agent-skill.git
+git clone https://github.com/qiao0919/create-agent-skill.git
 cd create-agent-skill
 
 # Install dependencies

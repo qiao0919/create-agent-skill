@@ -33,10 +33,10 @@
     "homepage": "https://agentskills.help",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/AuroraHuang22/create-agent-skill.git"
+        "url": "git+https://github.com/qiao0919/create-agent-skill.git"
     },
     "bugs": {
-        "url": "https://github.com/AuroraHuang22/create-agent-skill/issues"
+        "url": "https://github.com/qiao0919/create-agent-skill/issues"
     },
     "engines": {
         "node": ">=18.0.0"
